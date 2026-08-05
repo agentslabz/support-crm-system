@@ -1,0 +1,6 @@
+{
+  "name": "Support CRM System",
+  "description": "A production-ready Customer Support CRM dashboard for managing support tickets, customer notes, statistics, search, and ticket statuses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
